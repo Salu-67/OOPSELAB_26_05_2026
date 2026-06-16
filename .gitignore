@@ -1,0 +1,1 @@
+*.prp\n*.bak\n*.tmp\nDebug/\nRelease/\n*.o\n*.exe\noutput/\n*.log
